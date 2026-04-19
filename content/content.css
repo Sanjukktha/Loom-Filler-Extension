@@ -1,0 +1,4 @@
+/* Intentionally empty.
+   Dropdown styles live inside a Shadow DOM (see content.js) so that host-page
+   CSS cannot bleed in. This file is kept as a placeholder in case future
+   light-DOM helpers need styling. */

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Loom Filler</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header class="header">
+      <h1>Loom Filler</h1>
+      <label class="toggle">
+        <input type="checkbox" id="enabledToggle" />
+        <span class="slider"></span>
+        <span class="toggle-label">Enable suggestions</span>
+      </label>
+    </header>
+
+    <main>
+      <p class="hint">
+        Separate snippets with a line containing only <code>xxx</code>.
+      </p>
+      <textarea
+        id="snippetsInput"
+        spellcheck="false"
+        placeholder="Whatever you want to fill in with Loom Filler"
+      ></textarea>
+    </main>
+
+    <footer class="footer">
+      <span id="counter" class="counter">0 snippets saved</span>
+      <span id="status" class="status" aria-live="polite"></span>
+      <button id="saveBtn" class="save-btn">Save</button>
+    </footer>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
